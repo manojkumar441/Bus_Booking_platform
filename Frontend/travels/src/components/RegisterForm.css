@@ -1,95 +1,94 @@
-
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 .register-container {
-    min-height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    background: linear-gradient(135deg, #667eea, #764ba2);
-    font-family: Arial, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  font-family: Arial, sans-serif;
 }
 
 .register-form {
-    width: 380px;
-    padding: 35px;
-    background-color: white;
-    border-radius: 12px;
-    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  width: 380px;
+  padding: 35px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
 }
 
 .register-title {
-    text-align: center;
-    color: #333;
-    margin-bottom: 8px;
-    font-size: 26px;
+  text-align: center;
+  color: #333;
+  margin-bottom: 8px;
+  font-size: 26px;
 }
 
 .register-subtitle {
-    text-align: center;
-    color: #777;
-    margin-bottom: 25px;
-    font-size: 14px;
+  text-align: center;
+  color: #777;
+  margin-bottom: 25px;
+  font-size: 14px;
 }
 
 .form-group {
-    display: flex;
-    flex-direction: column;
-    margin-bottom: 18px;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 18px;
 }
 
 .form-group label {
-    margin-bottom: 8px;
-    color: #333;
-    font-weight: bold;
-    font-size: 14px;
+  margin-bottom: 8px;
+  color: #333;
+  font-weight: bold;
+  font-size: 14px;
 }
 
 .form-group input {
-    padding: 12px;
-    border: 1px solid #ccc;
-    border-radius: 6px;
-    outline: none;
-    font-size: 14px;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  font-size: 14px;
 }
 
 .form-group input:focus {
-    border-color: #667eea;
-    box-shadow: 0 0 5px rgba(102, 126, 234, 0.4);
+  border-color: #667eea;
+  box-shadow: 0 0 5px rgba(102, 126, 234, 0.4);
 }
 
 .register-btn {
-    width: 100%;
-    padding: 13px;
-    background-color: #667eea;
-    color: white;
-    border: none;
-    border-radius: 6px;
-    font-size: 16px;
-    font-weight: bold;
-    cursor: pointer;
-    transition: 0.3s;
+  width: 100%;
+  padding: 13px;
+  background-color: #667eea;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
 }
 
 .register-btn:hover {
-    background-color: #4c5ed0;
+  background-color: #4c5ed0;
 }
 
 .register-message {
-    text-align: center;
-    margin-top: 15px;
-    color: #333;
-    font-size: 14px;
-    overflow-wrap: anywhere;
+  text-align: center;
+  margin-top: 15px;
+  color: #333;
+  font-size: 14px;
+  overflow-wrap: anywhere;
 }
 
 @media (max-width: 450px) {
-    .register-form {
-        width: 90%;
-        padding: 25px;
-    }
+  .register-form {
+    width: 90%;
+    padding: 25px;
+  }
 }
