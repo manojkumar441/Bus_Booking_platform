@@ -1,0 +1,16 @@
+Buses
+seats
+users
+Registration 
+Login
+------------
+backend 
+--------------
+setup and installations
+apps and models
+serializers
+views
+url's
+admin dashborad
+crud api
+api testing

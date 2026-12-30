@@ -1,0 +1,115 @@
+/* Main Seat Page */
+.seat-page {
+    min-height: 100vh;
+    padding: 45px 6%;
+    background: #f8fafc;
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+}
+
+/* Bus Information Card */
+.bus-info-card {
+    max-width: 950px;
+    margin: 0 auto 35px;
+    padding: 30px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(15, 23, 42, 0.05);
+    position: relative;
+    overflow: hidden;
+}
+
+.bus-info-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, #2563eb, #60a5fa);
+}
+
+/* Bus Name */
+.bus-name {
+    color: #172554;
+    font-size: 27px;
+    font-weight: 800;
+    margin: 5px 0 25px;
+    letter-spacing: -0.5px;
+}
+
+/* Bus Details */
+.bus-number,
+.bus-origin,
+.bus-destination,
+.bus-start-time,
+.bus-reach-time {
+    display: inline-block;
+    width: calc(50% - 12px);
+    box-sizing: border-box;
+    padding: 14px;
+    margin: 5px;
+    background: #f8fafc;
+    border: 1px solid #edf2f7;
+    border-radius: 9px;
+    color: #475569;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.seat-card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+}
+
+.seat-heading {
+    text-align: center;
+    color: #1e293b;
+    margin-bottom: 25px;
+}
+
+.seat-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    max-width: 500px;
+    margin: auto;
+}
+
+.seat-item {
+    display: flex;
+    justify-content: center;
+}
+
+.seat-button {
+    width: 100%;
+    padding: 15px 8px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.available-seat {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.available-seat:hover {
+    background: #86efac;
+}
+
+.booked-seat {
+    background: #fee2e2;
+    color: #dc2626;
+    cursor: not-allowed;
+}
+
+@media (max-width: 600px) {
+    .seat-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
