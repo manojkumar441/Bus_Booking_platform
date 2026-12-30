@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+env/
+venv/
+
+# Django
+staticfiles/
+*.log
+
+# Environment variables
+.env
+
+# Local database
+db.sqlite3
+
+# Backup settings
+settings_backup.py
